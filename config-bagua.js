@@ -1,1 +1,1 @@
-window.BAGUA_API = ""; // URL HTTPS del nuevo servicio administrativo, sin barra final
+window.BAGUA_API = "https://bagua-milenaria-api.onrender.com";
